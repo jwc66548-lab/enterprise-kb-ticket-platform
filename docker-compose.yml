@@ -1,0 +1,82 @@
+# 一键启动：PostgreSQL(pgvector) + Redis + FastAPI 后端 + Next.js 前端
+# 使用：复制 .env.example 为 .env（可选，填入 LLM_API_KEY），执行 docker compose up -d --build
+# 访问：前端 http://localhost:3000  后端文档 http://localhost:8000/docs
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: kb_postgres
+    environment:
+      POSTGRES_USER: kb
+      POSTGRES_PASSWORD: kb_password
+      POSTGRES_DB: kb
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kb -d kb"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    container_name: kb_redis
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  backend:
+    build: ./backend
+    container_name: kb_backend
+    environment:
+      ENV: docker
+      LOG_JSON: "true"
+      DATABASE_URL: postgresql+psycopg://kb:kb_password@db:5432/kb
+      REDIS_URL: redis://redis:6379/0
+      SEED_DEMO: "true"
+      CORS_ORIGINS: '["http://localhost:3000","http://127.0.0.1:3000"]'
+      # 大模型（OpenAI 兼容协议，DeepSeek 直接可用）；留空则自动降级为离线摘录模式
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-deepseek-chat}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-auto}
+      EMBEDDING_API_KEY: ${EMBEDDING_API_KEY:-}
+      EMBEDDING_BASE_URL: ${EMBEDDING_BASE_URL:-}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-text-embedding-3-small}
+    ports:
+      - "8000:8000"
+    volumes:
+      - uploads:/app/data/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_BASE: ${NEXT_PUBLIC_API_BASE:-http://localhost:8000}
+    container_name: kb_frontend
+    environment:
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
+  redisdata:
+  uploads:

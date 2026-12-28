@@ -1,0 +1,323 @@
+{
+  "summary": {
+    "total": 13,
+    "answerable": 12,
+    "negative": 1,
+    "retrieval_hit_rate": 1.0,
+    "mrr": 1.0,
+    "citation_hit_rate": 1.0,
+    "answer_keyword_coverage": 1.0,
+    "no_answer_accuracy": 1.0,
+    "avg_latency_ms": 15.3,
+    "p95_latency_ms": 30,
+    "llm_provider": "offline",
+    "llm_model": "extractive-demo",
+    "embedding_model": "local:local-hash-v1:512",
+    "top_k": 5
+  },
+  "items": [
+    {
+      "id": "q01",
+      "question": "出差住宿费的报销标准是多少？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度"
+      ],
+      "cited_docs": [
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 30,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 一线城市（北京、上海、广州、深圳）：每人每晚上限 500 元。- 其他城市：每人每晚上限 350 元。- 超出标准的部分需由部门负责人在报销单中说明原因，否则超出部分由个人自理。[1]  答：不可以，必须开具公司抬头的增值税发票，否则无法报销。- 问：住宿费超标准了怎么办？答："
+    },
+    {
+      "id": "q02",
+      "question": "出差餐补每天多少钱？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "考勤与请假管理办法",
+        "员工差旅报销管理制度"
+      ],
+      "cited_docs": [
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 15,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 出差期间按每人每天 100 元的标准发放餐补，无需提供发票。- 会议或客户已统一安排用餐的当天，不再发放餐补。[1]  - 问：出差申请提交晚了还能报销吗？答：未提前提交出差申请的，需在报销单中补充说明，经部门负责人审批后方可报销。- 问：打车发票抬头开成个人可以吗？[2]  "
+    },
+    {
+      "id": "q03",
+      "question": "报销发票需要在多少天内提交？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度"
+      ],
+      "cited_docs": [
+        "员工差旅报销管理制度",
+        "员工差旅报销管理制度"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 15,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 必须提供增值税发票，抬头为「星河科技有限公司」，税号 91310000MA1K2XYZ7Q。- 发票需在费用实际发生后 30 天内提交，超期发票财务将不予受理。- 电子发票需同时上传原件 PDF，不得使用截图或照片。[1]  - 问：出差申请提交晚了还能报销吗？答：未提前提交出"
+    },
+    {
+      "id": "q04",
+      "question": "入职满 5 年有几天年假？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "考勤与请假管理办法",
+        "考勤与请假管理办法",
+        "考勤与请假管理办法",
+        "VPN 与账号安全使用指南",
+        "员工差旅报销管理制度"
+      ],
+      "cited_docs": [
+        "考勤与请假管理办法",
+        "考勤与请假管理办法"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 14,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 年假：入职满 1 年享受 5 天，满 5 年享受 10 天，满 10 年享受 15 天。年假可顺延至次年 3 月 31 日。- 病假：需在当日内通过 OA 提交申请，并附三级甲等医院出具的病假证明；急诊可先电话告知直属主管，事后 1 个工作日内补交材料。[1]  - 请假 1 "
+    },
+    {
+      "id": "q05",
+      "question": "请假 3 天需要谁审批？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "考勤与请假管理办法",
+        "考勤与请假管理办法",
+        "考勤与请假管理办法",
+        "考勤与请假管理办法",
+        "考勤与请假管理办法"
+      ],
+      "cited_docs": [
+        "考勤与请假管理办法",
+        "考勤与请假管理办法"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 16,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 请假 1 天以内（含 1 天）：直属主管审批。- 请假 1 天以上、3 天以内（含 3 天）：部门负责人审批。- 请假超过 3 天：部门负责人审批后，需报 HR 备案。[1]  1. 在 OA 系统「请假申请」中填写请假类型、起止时间与工作交接人。2. 审批通过后系统自动同步考"
+    },
+    {
+      "id": "q06",
+      "question": "VPN 连不上应该怎么排查？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "VPN 与账号安全使用指南",
+        "VPN 与账号安全使用指南",
+        "VPN 与账号安全使用指南",
+        "VPN 与账号安全使用指南",
+        "产品部署与故障处理手册"
+      ],
+      "cited_docs": [
+        "VPN 与账号安全使用指南",
+        "VPN 与账号安全使用指南"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 14,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 无法连接：先确认本机网络正常，再尝试切换节点（vpn1.example.com / vpn2.example.com），并重启客户端。- 提示证书过期：删除旧配置后，重新从 https://soft.example.com/vpn 下载配置文件并导入。- 连接成功但无法访问内网"
+    },
+    {
+      "id": "q07",
+      "question": "忘记单点登录密码怎么办？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "VPN 与账号安全使用指南",
+        "考勤与请假管理办法",
+        "VPN 与账号安全使用指南",
+        "VPN 与账号安全使用指南",
+        "员工差旅报销管理制度"
+      ],
+      "cited_docs": [
+        "VPN 与账号安全使用指南",
+        "考勤与请假管理办法"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 12,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 自助找回：登录 sso.example.com，点击「忘记密码」，通过手机验证码重置密码。- 账号被锁定：等待 30 分钟自动解锁，或联系 IT 服务台（分机 8000）人工解锁。- 离职或转岗：由 HR 发起权限回收，IT 在 1 个工作日内完成账号停用。[1]  - 问：忘"
+    },
+    {
+      "id": "q08",
+      "question": "客户退款审核通过后多久能到账？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "客户退款与售后政策",
+        "客户退款与售后政策",
+        "客户退款与售后政策",
+        "员工差旅报销管理制度",
+        "客户退款与售后政策"
+      ],
+      "cited_docs": [
+        "客户退款与售后政策",
+        "客户退款与售后政策"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 13,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 客服审核时效：收到退款申请后 1 个工作日内完成审核。- 退款到账时效：审核通过后 3 至 7 个工作日内，款项按原支付路径退回。- 使用优惠券的订单，优惠券不予退还；使用积分抵扣的部分退回积分账户。[2]  2. 客服在后台审核订单状态与退款原因，1 个工作日内完成。3. 审"
+    },
+    {
+      "id": "q09",
+      "question": "哪些商品不支持七天无理由退款？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "客户退款与售后政策",
+        "客户退款与售后政策",
+        "客户退款与售后政策",
+        "客户退款与售后政策",
+        "客户退款与售后政策"
+      ],
+      "cited_docs": [
+        "客户退款与售后政策",
+        "客户退款与售后政策"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 14,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 客户自签收之日起 7 天内，商品未激活、未使用且包装完好的，可申请无理由退款。- 定制类商品、已激活的许可证密钥、已开始提供的咨询服务不支持无理由退款。[1]  - 问：退款为什么还没到账？- 问：已经发货了还能退款吗？答：可以，但需在签收时拒收，或签收后按「七天无理由退款」流"
+    },
+    {
+      "id": "q10",
+      "question": "后端服务返回 502 应该怎么处理？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "产品部署与故障处理手册",
+        "产品部署与故障处理手册",
+        "VPN 与账号安全使用指南",
+        "VPN 与账号安全使用指南",
+        "知识库内容维护规范"
+      ],
+      "cited_docs": [
+        "产品部署与故障处理手册",
+        "产品部署与故障处理手册"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 16,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 页面返回 502 Bad Gateway：通常是后端服务未启动或端口配置错误。执行 `docker compose ps` 检查 backend 容器状态，并查看 `docker compose logs backend` 定位原因。- 接口请求超时：检查服务器防火墙是否放行 "
+    },
+    {
+      "id": "q11",
+      "question": "数据库备份文件保留多少天？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "产品部署与故障处理手册",
+        "产品部署与故障处理手册",
+        "VPN 与账号安全使用指南",
+        "知识库内容维护规范",
+        "客户退款与售后政策"
+      ],
+      "cited_docs": [
+        "产品部署与故障处理手册",
+        "产品部署与故障处理手册"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 15,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 数据库每日 02:00 进行全量备份，备份文件保留 14 天。- 上传的原始文档每日增量备份，随对象存储一起归档。- 恢复演练每季度执行一次，恢复流程记录在运维知识库中。[1]  1. 安装 Docker 24+ 与 Docker Compose v2。2. 复制 `.env."
+    },
+    {
+      "id": "q12",
+      "question": "制度类文档多久需要复核一次？",
+      "should_answer": true,
+      "retrieved_docs": [
+        "知识库内容维护规范",
+        "知识库内容维护规范",
+        "知识库内容维护规范",
+        "知识库内容维护规范",
+        "员工差旅报销管理制度"
+      ],
+      "cited_docs": [
+        "知识库内容维护规范",
+        "知识库内容维护规范"
+      ],
+      "retrieval_hit": true,
+      "mrr": 1.0,
+      "citation_hit": true,
+      "answer_coverage": 1.0,
+      "no_context": false,
+      "no_answer_correct": null,
+      "latency_ms": 14,
+      "answer_preview": "根据知识库中的相关资料，整理如下：  - 制度类文档每 6 个月复核一次，产品类文档每 3 个月复核一次。- 已失效的文档应在 30 天内下架或标注「已废止」，避免模型引用过期内容。- 客服高频问题每月汇总一次，补充进对应文档的「常见问题」章节。[1]  - 文档名称采用「主题 + 文档类型」形式，例如《员工差旅报销管"
+    },
+    {
+      "id": "q13",
+      "question": "公司年会在哪个酒店举办？",
+      "should_answer": false,
+      "retrieved_docs": [],
+      "cited_docs": [],
+      "retrieval_hit": false,
+      "mrr": 0.0,
+      "citation_hit": false,
+      "answer_coverage": 1.0,
+      "no_context": true,
+      "no_answer_correct": true,
+      "latency_ms": 11,
+      "answer_preview": "知识库中暂未找到与该问题相关的内容，暂时无法给出可靠回答。  你可以： 1. 换一种更具体的问法，或确认相关文档已上传并完成解析； 2. 在「知识库」页面补充对应文档后重新提问； 3. 点击回答下方的「转工单」，将问题提交给人工客服跟进。"
+    }
+  ]
+}

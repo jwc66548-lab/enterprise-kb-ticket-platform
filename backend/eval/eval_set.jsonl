@@ -1,0 +1,13 @@
+{"id": "q01", "question": "出差住宿费的报销标准是多少？", "expected_documents": ["员工差旅报销管理制度"], "expected_keywords": ["500", "350"], "expected_answer_keywords": ["500", "350"]}
+{"id": "q02", "question": "出差餐补每天多少钱？", "expected_documents": ["员工差旅报销管理制度"], "expected_keywords": ["100"], "expected_answer_keywords": ["100"]}
+{"id": "q03", "question": "报销发票需要在多少天内提交？", "expected_documents": ["员工差旅报销管理制度"], "expected_keywords": ["30"], "expected_answer_keywords": ["30"]}
+{"id": "q04", "question": "入职满 5 年有几天年假？", "expected_documents": ["考勤与请假管理办法"], "expected_keywords": ["10"], "expected_answer_keywords": ["10"]}
+{"id": "q05", "question": "请假 3 天需要谁审批？", "expected_documents": ["考勤与请假管理办法"], "expected_keywords": ["部门负责人"], "expected_answer_keywords": ["部门负责人"]}
+{"id": "q06", "question": "VPN 连不上应该怎么排查？", "expected_documents": ["VPN与账号安全使用指南"], "expected_keywords": ["vpn1", "重启"], "expected_answer_keywords": ["节点", "重启"]}
+{"id": "q07", "question": "忘记单点登录密码怎么办？", "expected_documents": ["VPN与账号安全使用指南"], "expected_keywords": ["sso.example.com"], "expected_answer_keywords": ["sso.example.com"]}
+{"id": "q08", "question": "客户退款审核通过后多久能到账？", "expected_documents": ["客户退款与售后政策"], "expected_keywords": ["3", "7"], "expected_answer_keywords": ["3", "7"]}
+{"id": "q09", "question": "哪些商品不支持七天无理由退款？", "expected_documents": ["客户退款与售后政策"], "expected_keywords": ["定制", "激活"], "expected_answer_keywords": ["定制", "激活"]}
+{"id": "q10", "question": "后端服务返回 502 应该怎么处理？", "expected_documents": ["产品部署与故障处理手册"], "expected_keywords": ["backend"], "expected_answer_keywords": ["backend"]}
+{"id": "q11", "question": "数据库备份文件保留多少天？", "expected_documents": ["产品部署与故障处理手册"], "expected_keywords": ["14"], "expected_answer_keywords": ["14"]}
+{"id": "q12", "question": "制度类文档多久需要复核一次？", "expected_documents": ["知识库内容维护规范"], "expected_keywords": ["6"], "expected_answer_keywords": ["6"]}
+{"id": "q13", "question": "公司年会在哪个酒店举办？", "expected_documents": [], "should_answer": false}
